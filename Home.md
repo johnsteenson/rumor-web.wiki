@@ -1,2 +1,1 @@
-Welcome to the rumor-web wiki!
-## 
+Rumor is a project to create a web-based RPG creation tool.
