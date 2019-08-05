@@ -97,10 +97,12 @@ A single template tile is copied to the visible layer.  A single template tile o
 ## Rectangular Template Tile
 A rectangular template tile will generate tiles on the visible layer which will make sure the the area the tile is drawn on is rectangularly enclosed.  These are the tiles the rectangular template will generate, based on this template grid:
 
+```
 |  1 |  2 |  3 |
 |  4 |  5 |  6 |
 |  7 |  8 |  9 |
 | 10 | 11 | 12 |
+```
 
 This will generate these tiles (with index 0 being the value of 1)
 1. 4
@@ -142,17 +144,17 @@ This will generate these tiles (with index 0 being the value of 1)
 
 Here we go!
 
+```
 |  1 |  2 |  3 |
 |  4 |  5 |  6 |
 |  7 |  8 |  9 |
 | 10 | 11 | 12 |
 | 13 | 14 | 15 |
 | 16 | 17 | 18 |
+```
 
 This will generate these tiles (with index 0 being the value of 1 for display purposes in palette).
 The generate tiles are animated and the sequence will be listed out.
-
-(TODO: animation sequences later)
 
 Tile zero is all shores 1-2-3.
 
@@ -223,8 +225,10 @@ Tile zero is all shores 1-2-3.
 
 ## Deep Water Tiles
 
+```
 | 1 | 2 | 3 |
 | 4 | 5 | 6 |
+```
 
 This will deviate from RM2K, and will not automatically draw shores.  This could potentially
 change in the future.
